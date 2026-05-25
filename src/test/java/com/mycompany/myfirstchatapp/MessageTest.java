@@ -21,6 +21,22 @@ public class MessageTest {
 
     Message instance = new Message();
 
+    @BeforeAll
+    public static void setUpClass() throws Exception {
+    }
+
+    @AfterAll
+    public static void tearDownClass() throws Exception {
+    }
+
+    @BeforeEach
+    public void setUp() throws Exception {
+    }
+
+    @AfterEach
+    public void tearDown() throws Exception {
+    }
+
     // ===== TEST DATA 1: From your image =====
     @Test
     public void testTask1_MessageHash_AndSend() {
@@ -103,5 +119,116 @@ public class MessageTest {
         int result1 = testInstance.returnTotalMessage(); // 1
         int result2 = testInstance.returnTotalMessage(); // 2
         assertEquals(2, result2);
+    }
+
+    /**
+     * Test of createMessageId method, of class Message.
+     */
+    @Test
+    public void testCreateMessageId() {
+        System.out.println("createMessageId");
+        Message instance = new Message();
+        String expResult = "";
+        String result = instance.createMessageId();
+        assertEquals(expResult, result);
+        // TODO review the generated test code and remove the default call to fail.
+        fail("The test case is a prototype.");
+    }
+
+    /**
+     * Test of createMsgHash method, of class Message.
+     */
+    @Test
+    public void testCreateMsgHash() {
+        System.out.println("createMsgHash");
+        String messageId = "";
+        String messageNumber = "";
+        String message = "";
+        Message instance = new Message();
+        String expResult = "";
+        String result = instance.createMsgHash(messageId, messageNumber, message);
+        assertEquals(expResult, result);
+        // TODO review the generated test code and remove the default call to fail.
+        fail("The test case is a prototype.");
+    }
+
+    /**
+     * Test of checkRecipientCell method, of class Message.
+     */
+    @Test
+    public void testCheckRecipientCell() {
+        System.out.println("checkRecipientCell");
+        String recipientNumber = "";
+        Message instance = new Message();
+        String expResult = "";
+        String result = instance.checkRecipientCell(recipientNumber);
+        assertEquals(expResult, result);
+        // TODO review the generated test code and remove the default call to fail.
+        fail("The test case is a prototype.");
+    }
+
+    /**
+     * Test of SentMessage method, of class Message.
+     */
+    @Test
+    public void testSentMessage() {
+        System.out.println("SentMessage");
+        String message = "";
+        String messageID = "";
+        String messageHash = "";
+        String recipientCell = "";
+        Message instance = new Message();
+        String expResult = "";
+        String result = instance.SentMessage(message, messageID, messageHash, recipientCell);
+        assertEquals(expResult, result);
+        // TODO review the generated test code and remove the default call to fail.
+        fail("The test case is a prototype.");
+    }
+
+    /**
+     * Test of printMessage method, of class Message.
+     */
+    @Test
+    public void testPrintMessage() {
+        System.out.println("printMessage");
+        String messageID = "";
+        String recipientCell = "";
+        String message = "";
+        Message instance = new Message();
+        String expResult = "";
+        String result = instance.printMessage(messageID, recipientCell, message);
+        assertEquals(expResult, result);
+        // TODO review the generated test code and remove the default call to fail.
+        fail("The test case is a prototype.");
+    }
+
+    /**
+     * Test of storeMessages method, of class Message.
+     */
+    @Test
+    public void testStoreMessages() {
+        System.out.println("storeMessages");
+        String messageID = "";
+        String recipientCell = "";
+        String message = "";
+        String messageHash = "";
+        Message instance = new Message();
+        instance.storeMessages(messageID, recipientCell, message, messageHash);
+        // TODO review the generated test code and remove the default call to fail.
+        fail("The test case is a prototype.");
+    }
+
+    /**
+     * Test of getStoredMessages method, of class Message.
+     */
+    @Test
+    public void testGetStoredMessages() {
+        System.out.println("getStoredMessages");
+        Message instance = new Message();
+        JSONArray expResult = null;
+        JSONArray result = instance.getStoredMessages();
+        assertEquals(expResult, result);
+        // TODO review the generated test code and remove the default call to fail.
+        fail("The test case is a prototype.");
     }
 }

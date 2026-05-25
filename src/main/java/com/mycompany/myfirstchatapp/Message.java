@@ -95,10 +95,10 @@ class Message {//beginning of class Message
       
       JSONObject json = new JSONObject();
       
-      json.put("MessageID:", messageID);
-      json.put("Message Hash:", messageHash);
-      json.put("Recipient cell:", recipientCell);
-      json.put("Message:", message);
+      json.put("MessageID", messageID);
+      json.put("Message Hash", messageHash);
+      json.put("Recipient cell", recipientCell);
+      json.put("Message", message);
      
       storedMessages.put(json);
   }//method to print out the details

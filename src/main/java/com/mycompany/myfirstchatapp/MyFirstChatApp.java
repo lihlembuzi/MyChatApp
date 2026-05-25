@@ -181,7 +181,7 @@ public class MyFirstChatApp {
          
      System.out.println(messageObj.printMessage(messageID, recipientCell, messages[i]));//calling the method to print message details
     
-      String messageStatus = messageObj.SentMessage( messageID,messageHashCode, recipientCell,messages[i]);//calling method for the user to chose whether they wanna store, send or delete
+      String messageStatus = messageObj.SentMessage(messages[i],messageID,messageHashCode,recipientCell);//calling method for the user to chose whether they wanna store, send or delete
       System.out.println("------------------------------------------------------------------------------------------------------------------ ");   
       
     if(messageStatus.equals("Sent") || messageStatus.equals("Stored")){
