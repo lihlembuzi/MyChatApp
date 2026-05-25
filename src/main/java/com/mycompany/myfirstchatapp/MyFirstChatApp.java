@@ -121,7 +121,7 @@ public class MyFirstChatApp {
               System.out.println("Welcome to QuickChat");//Start of part two
            }
         
-        
+   System.out.println("---------------------------------------------------------------------------------------");  
         
           
         
